@@ -45,4 +45,4 @@ pip install -r requirements.txt
 ## 4. External Weights & Data Setup (Not Included)
 Because field survey data and pretrained checkpoints are excluded from this repository:
 1. Obtain the `TabPFN v3.5` checkpoint (`tabpfn-v3.5-20260909.safetensors`) via the official `tabpfn` distribution / Hugging Face and place it under `inference_v6_5models/weights/tabpfn/`.
-2. Place authorized training tables under `Data/` and trained fold checkpoints under `inference_v6_5models/weights/` before running training or inference scripts.
+2. Place authorized training tables under `Data/` and trained fold checkpoints (available upon request by emailing `sanjiwana.arjasakusuma@ugm.ac.id`) under `inference_v6_5models/weights/` before running training or inference scripts.

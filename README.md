@@ -2,7 +2,7 @@
 
 This repository contains the source code, model architectures, training/benchmarking pipelines, ablation scripts, and 5-model inference package for national-scale crop commodity mapping (**Rice**, **Maize**, **Sugarcane**, and **Other**) across Indonesia using multisource remote sensing predictors (**Sentinel-2**, **Sentinel-1 SAR**, **CHIRPS**, **SRTM**, and **47 derived phenology descriptors**).
 
-> **Data & Weights Notice:** Field survey datasets, geospatial rasters, and trained model weights are **excluded** from this repository due to data-sharing restrictions. Only source code, model definitions, and inference pipelines are provided.
+> **Data & Weights Notice:** Field survey datasets, geospatial rasters, and trained model weights are **excluded** from this repository due to data-sharing restrictions. Only source code, model definitions, aggregated results, and inference pipelines are provided. If you need the trained model weights, please email **sanjiwana.arjasakusuma@ugm.ac.id**.
 
 ---
 
@@ -69,7 +69,7 @@ pip install -r requirements.txt
 ## Usage (With Authorized Local Data & Weights)
 
 1. Place authorized training CSVs in `Data/` (ignored by `.gitignore`).
-2. Place trained model weights and TabPFN v3.5 checkpoint in `inference_v6_5models/weights/` (ignored by `.gitignore`).
+2. Obtain the trained model weights by emailing `sanjiwana.arjasakusuma@ugm.ac.id` and place them (along with the TabPFN v3.5 checkpoint) in `inference_v6_5models/weights/` (ignored by `.gitignore`).
 3. **Run benchmarks / TabPFN + GeoTabPFN experiments:**
    ```bash
    python experimental/tabpfn_exp/run_all_tabpfn_nest16_classbal.py
