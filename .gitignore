@@ -1,0 +1,42 @@
+# Data & Geospatial Rasters (prohibited from public upload)
+Data/
+*.csv
+*.xlsx
+*.xls
+!results/
+!results/*.csv
+!results/*.xlsx
+*.tif
+*.tiff
+*.dbf
+*.shp
+*.shx
+*.prj
+
+# Model Weights, Checkpoints & Caches
+weights/
+**/weights/
+*.pth
+*.pt
+*.joblib
+*.pkl
+*.npz
+*.npy
+*.safetensors
+skrub_cache/
+**/skrub_cache/
+
+# Archives & Manuscripts
+*.7z
+*.zip
+*.docx
+*.pdf
+*.enl
+*.eni
+
+# Python / IDE
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/

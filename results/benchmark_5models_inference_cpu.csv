@@ -1,0 +1,6 @@
+Model,Device,Architecture,Weight Size (MB),Inference (ms / 634),Throughput (samples/s)
+GB-208 (SL*),CPU,400 trees,5.68,19.04,"33,297"
+MM-GeoMoE-208 (MM-DL*),CPU,"135,504 params",0.54,58.63,"10,814"
+"MM-TabPFN-208 (FM*, n_est=16)",CPU,11M-scale PFN (pre-trained),835.4,"233,506.4",2.72
+MM-TabFuse-208 (Hybrid #1),CPU,TabPFN + MM-GeoMoE + Gate,836.0,"137,290.8",4.62
+MM-GeoTabPFN-208 (Geo-FM #1),CPU,Global + 4 Regional TabPFN + Gate,835.4 (shared),"432,040.5",1.47

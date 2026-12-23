@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript."
+title: "Exploring Shallow, Deep Multimodal, and Foundation Models with Geographic Mixture-of-Experts for Crop Commodity Mapping in Indonesia"
+type: software
+authors:
+  - family-names: Arjasakusuma
+    given-names: Sanjiwana
+    email: sanjiwana.arjasakusuma@ugm.ac.id
+    affiliation: "Department of Geographic Information Science, Faculty of Geography, Universitas Gadjah Mada"
+  - family-names: Utami
+    given-names: Nur Laila Eka
+  - family-names: Marzuki
+  - family-names: Pratiwi
+    given-names: Maulydia Febrianti
+  - family-names: Huwaida
+    given-names: Tsamarah
+  - family-names: Hutahaean
+    given-names: Daniel Valerie Sahat
+  - family-names: Widagdo
+    given-names: Ageng Haryo
+  - family-names: Rini
+    given-names: Maria
+  - family-names: Sandhini
+    given-names: Ade Febri
+  - family-names: Aziz
+    given-names: Ammar Abdul
+license: MIT
+keywords:
+  - crop commodity mapping
+  - multimodal remote sensing
+  - TabPFN
+  - geographic mixture-of-experts
+  - Sentinel-1
+  - Sentinel-2

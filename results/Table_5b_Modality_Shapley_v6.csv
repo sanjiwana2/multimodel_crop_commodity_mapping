@@ -1,0 +1,15 @@
+model,dataset,metric,baseline_empty,shap_Optical,shap_SAR,shap_EnvSpatial,full_value
+Global+GeoMoE_TabPFN_208,Clean,test_4c,66.5615,9.7634,4.2114,7.4448,87.9811
+Global+GeoMoE_TabPFN_208,Clean,non_rice_3c,0.0,37.4528,19.1038,19.3868,75.9434
+Global+GeoMoE_TabPFN_208,Clean,macro_f1,0.1998,0.2967,0.1612,0.1668,0.8246
+Global+GeoMoE_TabPFN_208,Clean,rice,100.0,-4.1469,-3.2701,1.4455,94.0284
+Global+GeoMoE_TabPFN_208,Clean,maize,0.0,34.6547,14.1141,26.7267,75.4955
+Global+GeoMoE_TabPFN_208,Clean,sugar,0.0,59.5556,25.2222,7.8889,92.6667
+Global+GeoMoE_TabPFN_208,Clean,other,0.0,32.4883,24.3192,12.77,69.5775
+Global+GeoMoE_TabPFN_161,Combined,test_4c,66.5615,10.6572,3.7645,6.8086,87.7918
+Global+GeoMoE_TabPFN_161,Combined,non_rice_3c,0.0,37.0755,18.6321,18.5377,74.2453
+Global+GeoMoE_TabPFN_161,Combined,macro_f1,0.1998,0.3129,0.1569,0.1471,0.8167
+Global+GeoMoE_TabPFN_161,Combined,rice,100.0,-2.6145,-3.7046,0.9163,94.5972
+Global+GeoMoE_TabPFN_161,Combined,maize,0.0,35.3153,12.7928,27.7477,75.8559
+Global+GeoMoE_TabPFN_161,Combined,sugar,0.0,60.7778,25.4444,1.7778,88.0
+Global+GeoMoE_TabPFN_161,Combined,other,0.0,29.8122,24.8826,11.2207,65.9155

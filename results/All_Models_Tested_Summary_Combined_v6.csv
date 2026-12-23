@@ -1,0 +1,52 @@
+Rank,Model / Experiment,Stage / Family,4C Test (%),Non-Rice 3C (%),Macro F1,Rice (%),Maize (%),Sugarcane (%),Other (%)
+1,MM-GeoTabPFN-161,GeoMoE-TabPFN,87.79,74.25,0.8167,94.6,75.9,88.0,65.9
+2,MM-TabFuse-161,L6 TabPFN+MM Fusion,87.73,74.72,0.8176,94.3,77.1,89.3,64.8
+3,MM-TabPFN-161,TabPFN v3.5,87.73,74.43,0.8169,94.4,76.6,88.0,65.4
+4,L6_3Way (GB208 + MoE208 + MM-TabPFN-208),L6 TabPFN+MM Fusion,87.29,74.06,0.8145,93.9,75.1,92.7,64.5
+5,L6_3Way (GB208 + MoE208 + MM-TabPFN-161),L6 TabPFN+MM Fusion,87.19,73.3,0.8129,94.2,73.7,92.7,64.5
+6,MM-TabFuse-208,L6 TabPFN+MM Fusion,87.13,74.43,0.8123,93.5,75.5,92.0,65.4
+7,MM-TabPFN-208,TabPFN v3.5,87.07,74.53,0.8127,93.4,75.9,92.0,65.1
+8,MM-GeoTabPFN-208,GeoMoE-TabPFN,86.81,73.58,0.8085,93.5,75.0,90.7,64.2
+9,MM-PhenoFuse-161 (GB_208 + MoE_161 + SampleClass lambda_c(x)),Fusion + Pheno,86.15,68.77,0.7932,94.9,68.8,91.3,59.2
+10,MM-PhenoFuse-208 (GB_208 + MoE_208 + SampleClass lambda_c(x)),Fusion + Pheno,86.06,69.81,0.7989,94.2,70.6,93.3,58.6
+11,L4_Sample (GB_208 + MoE_161),Fusion + Pheno,85.96,68.02,0.789,95.0,67.6,90.7,59.2
+12,Opt2_DeepLatent_TabPFN_232,Multi-Modal TabPFN,85.93,71.98,0.793,92.9,72.6,92.7,62.3
+13,"L5 (SampleClassAdaptiveFusion, 161 Raw)",Adaptive Fusion,85.71,66.98,0.778,95.1,67.2,84.0,59.4
+14,L2_Global / L3_Class (GB_208 + MoE_161),Fusion + Pheno,85.62,66.98,0.7868,95.0,66.3,89.3,58.6
+15,L1_Fixed_0.10 (GB_208 + MoE_161),Fusion + Pheno,85.55,66.7,0.7849,95.0,66.3,88.7,58.0
+16,"L4 (SampleAdaptiveFusion, 161 Raw)",Adaptive Fusion,85.55,66.13,0.7741,95.3,66.3,83.3,58.6
+17,"L0_PhenoGB (GB + 47 Physical Pheno, 208d)",Shallow + Pheno,85.11,65.66,0.7794,94.9,64.5,88.7,57.7
+18,Opt1_MM_TabPFN_MetaTabPFN,Multi-Modal TabPFN,85.08,76.6,0.7934,89.3,80.4,94.7,63.1
+19,Opt1_MM_TabPFN_AdaptiveGate,Multi-Modal TabPFN,84.83,69.15,0.7814,92.7,74.6,90.7,51.5
+20,"L2 / L3 (Global / Class lambda, 161 Raw)",Adaptive Fusion,84.7,63.49,0.7622,95.4,62.3,82.0,57.5
+21,"L1 (Fixed lambda = 0.10, 161 Raw)",Fixed Blend,84.67,63.21,0.7619,95.5,62.0,82.7,56.9
+22,A4 / A5 (RPRS + Isotonic Calibration),RPRS + Cal,84.64,70.0,0.7727,92.0,70.1,89.3,61.7
+23,HGB_A1_232 (HistGB + 208 Pheno + 24 MoE),Hybrid + Pheno,84.54,70.28,0.7732,91.7,70.8,88.0,62.0
+24,"Gradient Boosting (Subsample, 161 Raw) (L0)",Shallow ML,84.38,62.64,0.7586,95.3,61.3,81.3,56.9
+25,OptionA1_232 (GB + 208 Pheno + 24 MoE),Hybrid + Pheno,84.32,69.34,0.7628,91.8,70.5,86.7,60.3
+26,HGB_208_Pheno (HistGB + 47 Pheno),Shallow + Pheno,84.32,64.34,0.7595,94.4,65.2,78.7,56.9
+27,A3 (RPRS Learned Gate),RPRS,84.16,69.72,0.7676,91.4,71.5,83.3,61.1
+28,HGB_161 (HistGB Baseline),Shallow ML,84.16,62.45,0.7472,95.1,64.3,73.3,54.9
+29,"A2 (Option A1 w/o P_MoE_Rice, 184d)",Hybrid Stack,83.94,70.28,0.7575,90.8,71.0,82.0,64.2
+30,"Option A1 (depth=5, 185 features)",Hybrid Stack,83.88,66.98,0.7474,92.4,69.4,80.7,57.5
+31,"Gradient Boosting (100 trees, Table 5 orig.)",Shallow ML,83.15,59.91,0.733,,,,
+32,R-GeoTabPFN-161,GeoMoE-TabPFN,83.15,62.45,0.7165,93.6,65.2,63.3,57.7
+33,R-GeoTabPFN-208,GeoMoE-TabPFN,82.84,62.17,0.7103,93.2,63.6,62.7,59.7
+34,Prototype #1 (GeoMoE + GBDT Experts),Hybrid Experts,82.78,62.92,0.7395,,,,
+35,MM-GeoMoE-208 (FastKAN + Mamba + 47 Pheno),Geo-MoE DL,81.99,67.74,0.7358,89.1,71.4,88.7,53.2
+36,Opt1_Optical_TabPFN,Multi-Modal TabPFN,81.1,64.15,0.7391,89.6,65.2,92.0,50.7
+37,MM-GeoMoE-161 (Zero-FiLM + SpatialEnvRouter),Geo-MoE DL,81.01,63.77,0.7053,89.7,66.7,75.3,54.4
+38,GeoMoE_TriModal (CE),Geo-MoE DL,80.44,63.49,0.703,,,,
+39,MinimalGeoMoE (99.7k params),Geo-MoE DL,79.72,57.55,0.6736,,,,
+40,Tri-Modal (Compact 160d),Tri-Modal DL,79.53,58.3,0.6735,,,,
+41,Tri-Modal (Full + FiLM),Tri-Modal DL,79.05,59.81,0.6729,,,,
+42,Random Forest,Shallow ML,78.83,42.64,0.6747,,,,
+43,GeoMoE_TriModal (Focal + Aux),Geo-MoE DL,77.63,62.74,0.671,,,,
+44,Prototype #3 (Soft-Tree GeoMoE),Geo-MoE DL,77.35,55.38,0.6308,,,,
+45,Extra Trees,Shallow ML,77.22,37.64,0.6517,,,,
+46,Opt1_Env_TabPFN,Multi-Modal TabPFN,77.13,43.58,0.5747,94.0,55.9,32.7,29.0
+47,Tri-Modal (Focal + Aux Loss),Tri-Modal DL,76.88,65.28,0.668,,,,
+48,CNN-1D (Hierarchical),1D Deep,74.7,53.58,0.6044,,,,
+49,CNN-1D-LSTM (Hierarchical),1D Deep,74.23,55.47,0.5967,,,,
+50,Opt1_SAR_TabPFN,Multi-Modal TabPFN,72.56,41.42,0.5595,88.2,31.9,56.0,50.1
+51,SVC (RBF Kernel),Shallow ML,67.29,4.53,0.2548,,,,

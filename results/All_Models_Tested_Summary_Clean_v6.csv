@@ -1,0 +1,26 @@
+Rank,Model / Experiment,Stage / Family,4C Test (%),Non-Rice 3C (%),Macro F1,Rice (%),Maize (%),Sugarcane (%),Other (%)
+1,MM-GeoTabPFN-208,GeoMoE-TabPFN,87.98,75.94,0.8246,94.0,75.5,92.7,69.6
+2,MM-TabFuse-208,L6 TabPFN+MM Fusion,87.76,75.28,0.8206,94.0,74.4,93.3,69.0
+3,L6_3Way (GB208 + MoE208 + MM-TabPFN-208),L6 TabPFN+MM Fusion,87.76,74.15,0.8172,94.6,73.3,94.0,67.0
+4,MM-TabPFN-208,TabPFN v3.5,87.51,75.19,0.8168,93.7,74.1,92.0,69.9
+5,L6_3Way (GB208 + MoE208 + MM-TabPFN-161),L6 TabPFN+MM Fusion,87.0,72.83,0.8062,94.1,70.8,94.0,67.0
+6,MM-TabFuse-161,L6 TabPFN+MM Fusion,87.0,73.21,0.8033,93.9,72.1,91.3,67.3
+7,MM-TabPFN-161,TabPFN v3.5,86.94,73.11,0.8028,93.9,72.3,91.3,66.8
+8,MM-GeoTabPFN-161,GeoMoE-TabPFN,86.62,72.08,0.7984,93.9,70.3,92.0,66.5
+9,Opt2_DeepLatent_TabPFN_232,Multi-Modal TabPFN,86.44,73.77,0.8027,92.8,71.2,93.3,69.6
+10,MM-PhenoFuse-208,Core v5 (Clean),84.57,67.55,0.777,,,,
+11,MM-PhenoFuse-161,Core v5 (Clean),84.23,65.38,0.7681,93.7,62.9,88.7,59.4
+12,Opt1_MM_TabPFN_MetaTabPFN,Multi-Modal TabPFN,83.85,72.45,0.7719,89.6,73.3,89.3,63.9
+13,GB-208,Core v5 (Clean),83.47,63.11,0.7584,,,,
+14,GB-161,Core v5 (Clean),82.4,59.25,0.7286,,,,
+15,Opt1_MM_TabPFN_AdaptiveGate,Multi-Modal TabPFN,82.37,64.15,0.7536,91.5,62.7,92.0,54.6
+16,R-GeoTabPFN-208,GeoMoE-TabPFN,81.89,62.92,0.7303,91.4,62.3,78.0,57.5
+17,R-GeoTabPFN-161,GeoMoE-TabPFN,81.32,59.62,0.7121,92.2,56.2,74.7,58.6
+18,Opt1_Optical_TabPFN,Multi-Modal TabPFN,80.63,65.57,0.7391,88.2,62.5,92.7,58.9
+19,MM-GeoMoE-161,Core v5 (Clean),79.24,60.09,0.68,,,,
+20,MM-GeoMoE-208,Core v5 (Clean),78.71,65.38,0.6912,,,,
+21,Random Forest,Core v5 (Clean),77.38,40.57,0.6572,,,,
+22,Opt1_Env_TabPFN,Multi-Modal TabPFN,75.9,41.42,0.5552,93.2,53.0,31.3,27.6
+23,Opt1_SAR_TabPFN,Multi-Modal TabPFN,72.71,40.85,0.5586,88.7,30.3,54.7,51.5
+24,CNN-1D,Core v5 (Clean),72.37,49.53,0.575,,,,
+25,CNN-1D-LSTM,Core v5 (Clean),69.94,49.06,0.5364,,,,
