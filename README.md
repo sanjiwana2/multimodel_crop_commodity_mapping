@@ -82,12 +82,7 @@ pip install -r requirements.txt
 
 ---
 
-## Key Results
-
-### Holdout Performance Progression & Ablation Summary
-![Model Performance Progression](figures/Figure_4_v6_Progression.png)
-
-![Controlled Ablation and Shapley Modality Attribution](figures/Figure_5_v6_Ablation_2x2.png)
+## Key Result
 
 ### Wall-to-Wall 2024 Inference Map (Majalengka Regency, West Java)
 ![Majalengka 5-Model Wall-to-Wall Crop Classification](figures/Figure_7_v6_Majalengka_5models.png)
