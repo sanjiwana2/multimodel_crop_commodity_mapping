@@ -34,6 +34,7 @@ This repository contains the source code, model architectures, training/benchmar
 │   ├── predict_raster.py         # Wall-to-wall GeoTIFF tile inference
 │   └── code/                     # Self-contained inference dependencies
 ├── results/                      # Aggregated benchmark, ablation, Shapley & timing summary tables (no raw data)
+├── figures/                      # Architecture, benchmark progression, ablation & inference map figures
 ├── requirement.md                # Detailed hardware, Python & package requirements
 ├── requirements.txt
 ├── CITATION.cff                  # Citation metadata
@@ -78,3 +79,20 @@ pip install -r requirements.txt
    python inference_v6_5models/predict.py --help
    python inference_v6_5models/predict_raster.py --help
    ```
+
+---
+
+## Key Architectures & Results
+
+### Model Architectures
+![MM-GeoMoE-208 Architecture](figures/Figure_2_v6_MM_GeoMoE_clean.png)
+
+![Hybrid and Geographic Foundation Fusion Architectures](figures/Figure_3_v6_Hybrid_Architectures_clean.png)
+
+### Holdout Performance Progression & Ablation Summary
+![Model Performance Progression](figures/Figure_4_v6_Progression.png)
+
+![Controlled Ablation and Shapley Modality Attribution](figures/Figure_5_v6_Ablation_2x2.png)
+
+### Wall-to-Wall 2024 Inference Map (Majalengka Regency, West Java)
+![Majalengka 5-Model Wall-to-Wall Crop Classification](figures/Figure_7_v6_Majalengka_5models.png)
