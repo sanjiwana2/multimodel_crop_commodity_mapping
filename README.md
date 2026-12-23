@@ -82,12 +82,7 @@ pip install -r requirements.txt
 
 ---
 
-## Key Architectures & Results
-
-### Model Architectures
-![MM-GeoMoE-208 Architecture](figures/Figure_2_v6_MM_GeoMoE_clean.png)
-
-![Hybrid and Geographic Foundation Fusion Architectures](figures/Figure_3_v6_Hybrid_Architectures_clean.png)
+## Key Results
 
 ### Holdout Performance Progression & Ablation Summary
 ![Model Performance Progression](figures/Figure_4_v6_Progression.png)
