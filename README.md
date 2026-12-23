@@ -96,3 +96,43 @@ pip install -r requirements.txt
 
 ### Wall-to-Wall 2024 Inference Map (Majalengka Regency, West Java)
 ![Majalengka 5-Model Wall-to-Wall Crop Classification](figures/Figure_7_v6_Majalengka_5models.png)
+
+---
+
+## Authors
+
+**Sanjiwana Arjasakusuma**<sup>a,*</sup>, **Nur Laila Eka Utami**<sup>a</sup>, **Marzuki**<sup>b</sup>, **Maulydia Febrianti Pratiwi**<sup>b</sup>, **Tsamarah Huwaida**<sup>a</sup>, **Daniel Valerie Sahat Hutahaean**<sup>a</sup>, **Ageng Haryo Widagdo**<sup>a</sup>, **Maria Rini**<sup>c</sup>, **Ade Febri Sandhini**<sup>d</sup>, and **Ammar Abdul Aziz**<sup>e</sup>
+
+- <sup>a</sup> Department of Geographic Information Science, Faculty of Geography, Universitas Gadjah Mada, Yogyakarta, Indonesia
+- <sup>b</sup> Archindo Geointelligence, Yogyakarta, Indonesia
+- <sup>c</sup> Indonesia Agrichemical Research Institute, PT Pupuk Indonesia (Persero), Jakarta, Indonesia
+- <sup>d</sup> Department of Earth Technology, Vocational School, Universitas Gadjah Mada, Yogyakarta, Indonesia
+- <sup>e</sup> School of Agriculture and Food Sustainability, The University of Queensland, Brisbane, Australia
+- <sup>*</sup> Corresponding author: `sanjiwana.arjasakusuma@ugm.ac.id`
+
+---
+
+## Citation
+
+If you use this code, please cite our software/manuscript (see [`CITATION.cff`](CITATION.cff)):
+
+```bibtex
+@software{arjasakusuma2026crop,
+  author  = {Arjasakusuma, Sanjiwana and Utami, Nur Laila Eka and Marzuki and Pratiwi, Maulydia Febrianti and Huwaida, Tsamarah and Hutahaean, Daniel Valerie Sahat and Widagdo, Ageng Haryo and Rini, Maria and Sandhini, Ade Febri and Aziz, Ammar Abdul},
+  title   = {Exploring Shallow, Deep Multimodal, and Foundation Models with Geographic Mixture-of-Experts for Crop Commodity Mapping in Indonesia},
+  year    = {2026},
+  url     = {https://github.com/sanjiwana2/multimodel_crop_commodity_mapping}
+}
+```
+
+---
+
+## Acknowledgements & Funding
+
+The authors thank Universitas Gadjah Mada, especially the Research Directorate (Direktorat Penelitian) through the **Academic Excellence Scheme A (2026)** funding, and the participating partner institutions (**PT Pupuk Indonesia** and **Indonesian Agrichemical Research Institute (IARI)**) for supporting field data collection and computational experiments.
+
+---
+
+## License
+
+This project is licensed under the MIT License — see [`LICENSE`](LICENSE) for details.
